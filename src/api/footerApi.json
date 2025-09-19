@@ -1,0 +1,17 @@
+[
+  {
+    "icon": "MdPlace",
+    "title": "Find us",
+    "details": "Goa"
+  },
+  {
+    "icon": "IoCallSharp",
+    "title": "Call us",
+    "details": "12345678"
+  },
+  {
+    "icon": "TbMailPlus",
+    "title": "Mail us",
+    "details": "rohandesai@gmail.com"
+  }
+]
