@@ -34,7 +34,7 @@ export const Country = () => {
     return country.region === filter;
   };
 
-  // here is the main logic
+ 
   const filterCountries = countries.filter(
     (country) => searchCountry(country) && filterRegion(country)
   );
